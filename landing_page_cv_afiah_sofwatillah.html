@@ -1,0 +1,530 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afiah Sofwatillah — Web Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2563eb',
+        'light-on-primary': '#ffffff',
+        'light-primary-hover': '#1d4ed8',
+        'light-primary-soft': '#eff6ff',
+        'light-on-primary-soft': '#1d4ed8',
+        'light-primary-border': '#bfdbfe',
+        'light-bg': '#f8fafc',
+        'light-on-bg': '#0f172a',
+        'light-surface': '#ffffff',
+        'light-on-surface': '#0f172a',
+        'light-text-muted': '#475569',
+        'light-border': '#e2e8f0',
+        'light-danger': '#dc2626',
+        'light-on-danger': '#ffffff',
+        'dark-primary': '#3b82f6',
+        'dark-on-primary': '#0f172a',
+        'dark-primary-hover': '#60a5fa',
+        'dark-primary-soft': '#192948',
+        'dark-on-primary-soft': '#93c5fd',
+        'dark-primary-border': '#2b4470',
+        'dark-bg': '#0f172a',
+        'dark-on-bg': '#f8fafc',
+        'dark-surface': '#1e293b',
+        'dark-on-surface': '#f8fafc',
+        'dark-text-muted': '#94a3b8',
+        'dark-border': '#334155',
+        'dark-danger': '#f87171',
+        'dark-on-danger': '#0f172a',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '36px',
+        '4xl': '48px',
+        'section-mobile': '52px',
+        'section-desktop': '72px',
+        'hero-top': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '60px', letterSpacing: '-0.96px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.64px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.52px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.44px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.36px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.84px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-bg dark:bg-dark-bg text-light-on-bg dark:text-dark-on-bg font-body antialiased transition-colors duration-state-change" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 h-[64px] bg-light-bg/90 dark:bg-dark-bg/90 backdrop-blur-md border-b border-light-border dark:border-dark-border">
+    <div class="max-w-[1080px] mx-auto px-xl h-full flex items-center justify-between gap-lg">
+      <a href="#home" class="font-headline text-headline-md text-light-on-bg dark:text-dark-on-bg tracking-tight">
+        <span data-design-text-token="headline-md">Afiah Sofwatillah<span class="text-light-primary dark:text-dark-primary">.</span></span>
+      </a>
+
+      <div class="flex items-center gap-2xl">
+        <nav class="hidden md:flex items-center gap-xl" aria-label="Navigasi utama">
+          <a href="#about" class="font-body text-body-md text-light-text-muted dark:text-dark-text-muted hover:text-light-primary dark:hover:text-dark-on-primary-soft transition-colors duration-state-change" data-design-text-token="body-md">About</a>
+          <a href="#skills" class="font-body text-body-md text-light-text-muted dark:text-dark-text-muted hover:text-light-primary dark:hover:text-dark-on-primary-soft transition-colors duration-state-change" data-design-text-token="body-md">Skills</a>
+          <a href="#projects" class="font-body text-body-md text-light-text-muted dark:text-dark-text-muted hover:text-light-primary dark:hover:text-dark-on-primary-soft transition-colors duration-state-change" data-design-text-token="body-md">Projects</a>
+          <a href="#contact" class="font-body text-body-md text-light-text-muted dark:text-dark-text-muted hover:text-light-primary dark:hover:text-dark-on-primary-soft transition-colors duration-state-change" data-design-text-token="body-md">Contact</a>
+        </nav>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Ubah tema terang atau gelap" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border hover:border-light-primary-border dark:hover:border-dark-primary-border transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <span id="theme-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="pt-4xl md:pt-hero-top pb-section-mobile md:pb-section-desktop">
+      <div class="max-w-[1080px] mx-auto px-xl">
+        <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr] gap-4xl items-center">
+          <div class="flex flex-col items-start gap-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm">
+              <span class="w-2 h-2 rounded-full bg-light-primary dark:bg-dark-primary" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm">Open to Work</span>
+            </span>
+
+            <div class="flex flex-col gap-xs">
+              <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-bg dark:text-dark-on-bg text-balance" data-design-text-token="display-lg">
+                Afiah Sofwatillah
+              </h1>
+              <p class="font-headline text-headline-md text-light-primary dark:text-dark-on-primary-soft" data-design-text-token="headline-md">
+                Web Developer
+              </p>
+            </div>
+
+            <p class="font-body text-body-lg text-light-text-muted dark:text-dark-text-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              Merancang dan membangun aplikasi web yang bersih, cepat, serta mudah digunakan dengan perhatian tinggi pada detail antarmuka dan pengalaman pengguna.
+            </p>
+
+            <!-- COMPONENT: button-primary -->
+            <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-xl py-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-[0_12px_28px_rgba(37,99,235,0.1)] dark:shadow-[0_12px_28px_rgba(37,99,235,0.25)] hover:bg-light-primary-hover dark:hover:bg-dark-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span data-design-text-token="label-lg">Lihat Project</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+            </a>
+          </div>
+
+          <div class="flex justify-center md:justify-end">
+            <div class="w-full max-w-[280px] md:max-w-[340px] aspect-[4/4.4] p-sm rounded-xl bg-light-primary-soft dark:bg-dark-primary-soft border-2 border-light-primary-border dark:border-dark-primary-border shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)]">
+              <img src="Afiah_Sofwatillah_2410614125.png" alt="Foto profil Afiah Sofwatillah" class="w-full h-full object-cover rounded-lg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-section-mobile md:py-section-desktop">
+      <div class="max-w-[1080px] mx-auto px-xl">
+        <div class="flex flex-col gap-xs mb-2xl">
+          <span class="font-label text-label-md uppercase text-light-primary dark:text-dark-on-primary-soft" data-design-text-token="label-md">About</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-bg dark:text-dark-on-bg text-balance" data-design-text-token="headline-lg">
+            Tentang Saya
+          </h2>
+        </div>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="max-w-[820px] bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border rounded-lg p-xl md:p-2xl shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)]">
+          <div class="flex flex-col gap-md">
+            <p class="font-body text-body-lg text-light-text-muted dark:text-dark-text-muted text-pretty" data-design-text-token="body-lg">
+              Saya Mahasiswa semester 5 Teknik Informatika Universitas Mayasari Bakti yang berfokus pada pengembangan full-stack dengan irisan Web Development dan UI/UX Design. Saya percaya antarmuka yang baik adalah yang memudahkan pengguna mencapai tujuannya tanpa hambatan.
+            </p>
+            <p class="font-body text-body-lg text-light-text-muted dark:text-dark-text-muted text-pretty" data-design-text-token="body-lg">
+              Dengan latar belakang pengembangan front-end modern dan perancangan sistem desain, saya terbiasa menjembatani kebutuhan bisnis, desain visual, dan implementasi kode yang terstruktur serta mudah dirawat.
+            </p>
+            <p class="font-body text-body-lg text-light-text-muted dark:text-dark-text-muted text-pretty" data-design-text-token="body-lg">
+              Saat ini saya terbuka untuk peluang kerja penuh waktu maupun kolaborasi proyek freelance bersama tim produk, startup, maupun agensi digital.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+	<section id="skills" class="py-section-mobile md:py-section-desktop">
+	  <div class="max-w-[1080px] mx-auto px-xl">
+	    <div class="flex flex-col gap-xs mb-2xl">
+	      <span class="font-label text-label-md uppercase text-light-primary dark:text-dark-on-primary-soft" data-design-text-token="label-md">Skills</span>
+	      <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-bg dark:text-dark-on-bg text-balance" data-design-text-token="headline-lg">
+	        Keahlian &amp; Teknologi
+	      </h2>
+	    </div>
+
+	    <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+	      <!-- Frontend Web -->
+	      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border rounded-md p-xl shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)] flex flex-col gap-lg">
+	        <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Frontend Web</h3>
+	        <div class="flex flex-wrap gap-2">
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">HTML</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">CSS</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">JavaScript</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">Responsive Web Design</span>
+	        </div>
+	      </article>
+
+	      <!-- Backend Web -->
+	      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border rounded-md p-xl shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)] flex flex-col gap-lg">
+	        <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Backend Web (Basic)</h3>
+	        <div class="flex flex-wrap gap-2">
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">PHP</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">Laravel</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">MySQL</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">Blade</span>
+	        </div>
+	      </article>
+
+	      <!-- UI/UX Design -->
+	      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border rounded-md p-xl shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)] flex flex-col gap-lg">
+	        <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">UI/UX Design</h3>
+	        <div class="flex flex-wrap gap-2">
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">Figma</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">Wireframing</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">Prototyping</span>
+	          <span data-component-id="badge-skill" data-component-type="badge" data-component-variant="skill" class="inline-flex items-center px-md py-xs rounded-full bg-light-primary-soft dark:bg-dark-primary-soft border border-light-primary-border dark:border-dark-primary-border text-light-on-primary-soft dark:text-dark-on-primary-soft font-label text-label-sm" data-design-text-token="label-sm">UI Design</span>
+	        </div>
+	      </article>
+	    </div>
+	  </div>
+	</section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-section-mobile md:py-section-desktop">
+      <div class="max-w-[1080px] mx-auto px-xl">
+        <div class="flex flex-col gap-xs mb-2xl">
+          <span class="font-label text-label-md uppercase text-light-primary dark:text-dark-on-primary-soft" data-design-text-token="label-md">Projects</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-bg dark:text-dark-on-bg text-balance" data-design-text-token="headline-lg">
+            Proyek Pilihan
+          </h2>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+          <!-- Rendered via createProjectCard(project) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-section-mobile md:py-section-desktop">
+      <div class="max-w-[1080px] mx-auto px-xl">
+        <div class="flex flex-col gap-xs mb-2xl">
+          <span class="font-label text-label-md uppercase text-light-primary dark:text-dark-on-primary-soft" data-design-text-token="label-md">Contact</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-bg dark:text-dark-on-bg text-balance" data-design-text-token="headline-lg">
+            Mari Terhubung
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3xl bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border rounded-lg p-xl md:p-2xl shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)]">
+          <div class="flex flex-col justify-between gap-xl">
+            <div class="flex flex-col gap-md">
+              <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">
+                Diskusikan Peluang atau Proyek
+              </h3>
+              <p class="font-body text-body-md text-light-text-muted dark:text-dark-text-muted text-pretty" data-design-text-token="body-md">
+                Punya posisi Web Developer yang sesuai atau ingin berkolaborasi membangun website? Silakan hubungi langsung lewat WhatsApp, LinkedIn, atau kirim pesan singkat di samping.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row md:flex-col lg:flex-row gap-md">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="https://wa.me/6285724542289" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full md:w-auto inline-flex items-center justify-center gap-2 px-xl py-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-[0_12px_28px_rgba(37,99,235,0.1)] dark:shadow-[0_12px_28px_rgba(37,99,235,0.25)] hover:bg-light-primary-hover dark:hover:bg-dark-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat WhatsApp</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full md:w-auto inline-flex items-center justify-center gap-2 px-xl py-md rounded bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border font-label text-label-lg hover:border-light-primary-border dark:hover:border-dark-primary-border transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+                <span data-design-text-token="label-lg">Lihat LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <form id="contact-form" novalidate class="flex flex-col gap-lg">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Nama</span>
+              <input id="contact-name" name="name" type="text" placeholder="Nama lengkap atau perusahaan" aria-describedby="name-error" class="w-full rounded bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border px-md py-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-text-muted dark:placeholder:text-dark-text-muted focus:outline-none focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary-soft dark:focus:ring-dark-primary-soft transition-colors duration-state-change">
+              <span id="name-error" data-design-text-token="label-sm" class="font-label text-label-sm text-light-danger dark:text-dark-danger hidden" role="alert"></span>
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Pesan</span>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Ceritakan singkat kebutuhan atau posisi yang ditawarkan" aria-describedby="message-error" class="w-full rounded bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border px-md py-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-text-muted dark:placeholder:text-dark-text-muted focus:outline-none focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary-soft dark:focus:ring-dark-primary-soft transition-colors duration-state-change resize-y"></textarea>
+              <span id="message-error" data-design-text-token="label-sm" class="font-label text-label-sm text-light-danger dark:text-dark-danger hidden" role="alert"></span>
+            </label>
+
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full md:w-auto self-start inline-flex items-center justify-center gap-2 px-xl py-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg shadow-[0_12px_28px_rgba(37,99,235,0.1)] dark:shadow-[0_12px_28px_rgba(37,99,235,0.25)] hover:bg-light-primary-hover dark:hover:bg-dark-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span data-design-text-token="label-lg">Kirim</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-2xl border-t border-light-border dark:border-dark-border">
+    <div class="max-w-[1080px] mx-auto px-xl text-center">
+      <p class="font-body text-body-md text-light-text-muted dark:text-dark-text-muted" data-design-text-token="body-md">
+        © <span id="year">2026</span> Afiah Sofwatillah. Seluruh hak cipta dilindungi.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Auto year
+      const yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // 2. Theme toggle + localStorage (try/catch for sandboxed iframes)
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+
+      function applyTheme(theme) {
+        const isDark = theme === 'dark';
+        document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+        if (themeIcon) {
+          themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+        }
+      }
+
+      let savedTheme = 'light';
+      try {
+        const stored = localStorage.getItem('cv-theme');
+        if (stored === 'dark' || stored === 'light') {
+          savedTheme = stored;
+        }
+      } catch (e) {
+        // Ignore storage errors in opaque origins
+      }
+      applyTheme(savedTheme);
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', function () {
+          const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+          const next = current === 'dark' ? 'light' : 'dark';
+          applyTheme(next);
+          try {
+            localStorage.setItem('cv-theme', next);
+          } catch (e) {
+            // Ignore storage errors
+          }
+        });
+      }
+
+      // 3. Render 3 Project Cards using createElement & textContent
+      const projects = [
+        {
+          title: 'Virtual Practice Lab',
+          description: 'Aplikasi web untuk siswa dan guru RPL yang menyediakan materi, simulasi praktik, latihan, dan pemantauan progres belajar. Tampilan responsif memungkinkan siswa berlatih lewat komputer maupun ponsel.',
+          stack: ['Laravel', 'PHP', 'MySQL', 'Blade', 'JavaScript'],
+          url: 'https://virtual-practice-lab.vercel.app/'
+        },
+        {
+            title: 'Kustomisasi Blog Personal – Blogger',
+            description: 'Mengustomisasi template Blogger dengan menambahkan marquee HTML, pemutar musik, menu navigasi, logo, tautan media sosial, serta bagian About dan kutipan untuk memperkuat tampilan personal blog.',
+            stack: ['Blogger', 'HTML', 'Kustomisasi Template'],
+            url: 'https://afiahsofwatillah.blogspot.com/'
+        },
+        {
+          title: 'Katalog Produk Interaktif',
+          description: 'Katalog produk kecantikan Fiishop dengan pencarian nama, filter merek, harga perkiraan rupiah, dan tombol pesan langsung lewat WhatsApp.',
+          stack: ['React', 'REST API'],
+          url: 'katalog.html'
+        }
+      ];
+
+      function createProjectCard(project) {
+        const article = document.createElement('article');
+        article.setAttribute('data-component-id', 'card-action');
+        article.setAttribute('data-component-type', 'card');
+        article.setAttribute('data-component-variant', 'action');
+        article.className = 'h-full flex flex-col justify-between gap-lg bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface border border-light-border dark:border-dark-border rounded-lg p-xl shadow-[0_4px_14px_rgba(15,23,42,0.05)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.25)] hover:-translate-y-1 hover:border-light-primary-border dark:hover:border-dark-primary-border transition-all duration-card-hover ease-card-hover';
+
+        const topWrap = document.createElement('div');
+        topWrap.className = 'flex flex-col gap-sm';
+
+        const header = document.createElement('header');
+        const title = document.createElement('h3');
+        title.className = 'font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface';
+        title.setAttribute('data-design-text-token', 'headline-sm');
+        title.textContent = project.title;
+        header.appendChild(title);
+
+        const desc = document.createElement('p');
+        desc.className = 'font-body text-body-md text-light-text-muted dark:text-dark-text-muted text-pretty';
+        desc.setAttribute('data-design-text-token', 'body-md');
+        desc.textContent = project.description;
+
+        topWrap.appendChild(header);
+        topWrap.appendChild(desc);
+
+        const footer = document.createElement('footer');
+        footer.className = 'flex flex-col gap-md';
+
+        const stackRow = document.createElement('div');
+        stackRow.className = 'flex flex-wrap gap-xs';
+        project.stack.forEach(function (tech) {
+          const tag = document.createElement('span');
+          tag.className = 'px-sm py-xs rounded-sm bg-light-bg dark:bg-dark-bg border border-light-border dark:border-dark-border text-light-text-muted dark:text-dark-text-muted font-label text-label-sm';
+          tag.setAttribute('data-design-text-token', 'label-sm');
+          tag.textContent = tech;
+          stackRow.appendChild(tag);
+        });
+
+        const link = document.createElement('a');
+        link.href = project.url;
+        link.className = 'inline-flex items-center gap-1 font-label text-label-lg text-light-primary dark:text-dark-on-primary-soft hover:underline';
+
+        const linkText = document.createElement('span');
+        linkText.setAttribute('data-design-text-token', 'label-lg');
+        linkText.textContent = 'Lihat Detail';
+
+        const arrowIcon = document.createElement('span');
+        arrowIcon.className = 'material-symbols-outlined text-[18px]';
+        arrowIcon.setAttribute('aria-hidden', 'true');
+        arrowIcon.textContent = 'arrow_forward';
+
+        link.appendChild(linkText);
+        link.appendChild(arrowIcon);
+
+        footer.appendChild(stackRow);
+        footer.appendChild(link);
+
+        article.appendChild(topWrap);
+        article.appendChild(footer);
+        return article;
+      }
+
+      const projectsGrid = document.getElementById('projects-grid');
+      if (projectsGrid) {
+        projects.forEach(function (project) {
+          projectsGrid.appendChild(createProjectCard(project));
+        });
+      }
+
+      // 4. Contact Form validation + WhatsApp redirect
+      const contactForm = document.getElementById('contact-form');
+      const nameInput = document.getElementById('contact-name');
+      const messageInput = document.getElementById('contact-message');
+      const nameError = document.getElementById('name-error');
+      const messageError = document.getElementById('message-error');
+
+      function setFieldError(inputEl, errorEl, msg) {
+        if (!inputEl || !errorEl) return;
+        if (msg) {
+          inputEl.classList.add('is-invalid', 'border-light-danger', 'dark:border-dark-danger');
+          inputEl.setAttribute('aria-invalid', 'true');
+          errorEl.textContent = msg;
+          errorEl.classList.remove('hidden');
+        } else {
+          inputEl.classList.remove('is-invalid', 'border-light-danger', 'dark:border-dark-danger');
+          inputEl.removeAttribute('aria-invalid');
+          errorEl.textContent = '';
+          errorEl.classList.add('hidden');
+        }
+      }
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const nama = nameInput ? nameInput.value.trim() : '';
+          const pesan = messageInput ? messageInput.value.trim() : '';
+
+          let valid = true;
+          if (!nama) {
+            setFieldError(nameInput, nameError, 'Mohon isi nama Anda terlebih dahulu.');
+            valid = false;
+          } else {
+            setFieldError(nameInput, nameError, '');
+          }
+
+          if (!pesan) {
+            setFieldError(messageInput, messageError, 'Mohon tulis pesan singkat Anda.');
+            valid = false;
+          } else {
+            setFieldError(messageInput, messageError, '');
+          }
+
+          if (!valid) return;
+
+          const text = encodeURIComponent('Halo, saya ' + nama + '. ' + pesan);
+          window.open('https://wa.me/6285724542289?text=' + text, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
